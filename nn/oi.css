@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    overflow-x:hidden;
+    color:white;
+
+    background:linear-gradient(
+    -45deg,
+    #ff4e9b,
+    #ff79c6,
+    #ff2e63,
+    #ff99cc,
+    #ff6ec7);
+
+    background-size:400% 400%;
+    animation:fundo 15s ease infinite;
+}
+
+/* Fundo animado */
+
+@keyframes fundo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Corações brilhando */
+
+body::before{
+    content:"❤️ 💖 💕 💗 💘 🤍";
+    position:fixed;
+    top:-30px;
+    left:0;
+    width:100%;
+    font-size:28px;
+    display:flex;
+    justify-content:space-around;
+    animation:chuva 10s linear infinite;
+    opacity:.25;
+}
+
+@keyframes chuva{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(120vh);
+    }
+}
+
+header{
+    margin-top:60px;
+    text-align:center;
+}
+
+header h1{
+    font-family:"Great Vibes",cursive;
+    font-size:80px;
+    text-shadow:
+    0 0 15px white,
+    0 0 35px hotpink,
+    0 0 60px deeppink;
+    animation:brilho 2s infinite alternate;
+}
+
+@keyframes brilho{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.04);
+    }
+
+}
+
+header p{
+    margin-top:15px;
+    font-size:22px;
+    opacity:.95;
+}
+
+main{
+    width:min(1000px,90%);
+    margin:50px auto;
+}
+
+.card{
+
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    margin:30px 0;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.25),
+    inset 0 0 20px rgba(255,255,255,.1);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px) scale(1.02);
+
+    box-shadow:
+    0 20px 60px rgba(255,20,147,.5);
+
+}
+
+.card h2{
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+}
+
+.card ul{
+
+    list-style:none;
+
+}
+
+.card li{
+
+    padding:12px;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.card li:hover{
+
+    transform:translateX(15px);
+
+    color:#fff0f6;
+
+}
+
+.destaque{
+
+    background:linear-gradient(135deg,
+    rgba(255,255,255,.2),
+    rgba(255,255,255,.08));
+
+    border:2px solid rgba(255,255,255,.4);
+
+}
+
+button{
+
+    display:block;
+
+    margin:40px auto;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(45deg,#ff006a,#ff4da6,#ff8ac9);
+
+    background-size:200%;
+
+    transition:.4s;
+
+    box-shadow:
+    0 0 25px hotpink;
+
+}
+
+button:hover{
+
+    background-position:right;
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 45px #ff66c4;
+
+}
+
+#mensagem{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    animation:pulse 1s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+footer{
+
+    margin-top:60px;
+
+    width:100%;
+
+    padding:25px;
+
+    text-align:center;
+
+    background:rgba(0,0,0,.2);
+
+    backdrop-filter:blur(15px);
+
+}
